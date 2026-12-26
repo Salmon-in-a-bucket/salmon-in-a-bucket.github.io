@@ -1,2 +1,26 @@
-# salmon-in-a-bucket.github.io
-Personal website of Salmon
+# Salmon — personal bio
+
+Статический персональный сайт для GitHub Pages.
+
+## Файлы
+- `index.html` — содержимое и ссылки.
+- `style.css` — оформление и адаптация под мобильные устройства.
+- `script.js` — преобразование фонового изображения в ASCII-символы.
+- `assets/avatar.png` — аватар профиля.
+- `assets/background-source.jpg` — изображение, которое отображается на фоне в виде ASCII-art.
+
+## Публикация на GitHub Pages
+1. Создай публичный репозиторий `Salmon-in-a-bucket.github.io`.
+2. Загрузи содержимое этой папки в корень репозитория.
+3. Открой Settings → Pages.
+4. В Build and deployment выбери `Deploy from a branch`.
+5. Выбери ветку `main` и папку `/ (root)`, затем нажми Save.
+6. После публикации сайт будет доступен по адресу `https://salmon-in-a-bucket.github.io`.
+
+## Настройка
+- Тексты и ссылки редактируются в `index.html`.
+- Цвета и размеры — в `style.css`.
+- Плотность символов и обработка изображения — в `script.js`.
+- Для замены фоновой картинки положи новое изображение в `assets/background-source.jpg`, сохранив имя файла.
+
+Логотипы основных платформ встроены как SVG прямо в HTML, поэтому для них не нужны внешние API или загрузка с CDN.
