@@ -1,16 +1,17 @@
-# Salmon — personal website
+# Salmon — personal website (v11)
 
-## Publish with GitHub Pages
-1. Upload the contents of this folder to the root of `Salmon-in-a-bucket.github.io`.
-2. In Settings → Pages, select `Deploy from a branch`, branch `main`, folder `/ (root)`.
-3. Commit changes and wait for GitHub Pages to deploy.
+## Publish
+Upload the contents of this folder to the root of the GitHub Pages repository. Keep `index.html`, `style.css`, `script.js`, and `assets/` together.
 
-## Background
-A single 1920×1080 static ASCII portrait is used on every device. It is centered, scaled proportionally to the viewport width, never tiled, and remains fixed behind the scrolling content.
+## Updates in v11
+- Section title changed to `Telegram Channels`.
+- Hero motto and language codes now share one line: `ГЛАВНАЯ ТВАРЬ РУНЕТА | RU · BE · BG`.
+- Background is one static, non-repeating 16:9 ASCII-rendered portrait, shared across screen sizes.
+- AnimeLib and MangaLib use their supplied logo images.
 
-## Editing
-- `index.html`: text, profile labels, and links.
-- `style.css`: layout, colors, translucent cards, responsive rules.
-- `script.js`: footer year.
-- `assets/background-ascii.png`: unified static ASCII background.
-- `assets/avatar.png`: profile avatar.
+## Files
+- `index.html`: profile content and links.
+- `style.css`: layout and responsive presentation.
+- `script.js`: year and icon fallback behavior.
+- `assets/background-ascii-v11.png`: generated static ASCII background.
+- `assets/animelib.png`, `assets/mangalib.png`: supplied platform logos.
