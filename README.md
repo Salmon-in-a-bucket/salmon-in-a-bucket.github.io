@@ -1,26 +1,24 @@
-# Salmon — personal bio
+# Salmon — personal website
 
-Статический персональный сайт для GitHub Pages.
+Static personal page for GitHub Pages.
 
-## Файлы
-- `index.html` — содержимое и ссылки.
-- `style.css` — оформление и адаптация под мобильные устройства.
-- `script.js` — преобразование фонового изображения в ASCII-символы.
-- `assets/avatar.png` — аватар профиля.
-- `assets/background-source.jpg` — изображение, которое отображается на фоне в виде ASCII-art.
+## Update the published site
+1. Download and extract this archive.
+2. Open the repository `Salmon-in-a-bucket.github.io`.
+3. Upload the contents of the `salmon-bio` folder to the repository root.
+4. Commit the changes to the `main` branch. GitHub Pages will redeploy automatically.
 
-## Публикация на GitHub Pages
-1. Создай публичный репозиторий `Salmon-in-a-bucket.github.io`.
-2. Загрузи содержимое этой папки в корень репозитория.
-3. Открой Settings → Pages.
-4. В Build and deployment выбери `Deploy from a branch`.
-5. Выбери ветку `main` и папку `/ (root)`, затем нажми Save.
-6. После публикации сайт будет доступен по адресу `https://salmon-in-a-bucket.github.io`.
+## ASCII background
+- `assets/background-source.jpg` — supplied manga illustration.
+- `assets/background-mask.png` — foreground mask prepared for the illustration.
+- `script.js` converts the masked portrait into dense emerald ASCII glyphs.
+- The eye area receives a short blink overlay at irregular intervals.
+- The canvas scales to desktop and mobile viewports without stretching the image.
 
-## Настройка
-- Тексты и ссылки редактируются в `index.html`.
-- Цвета и размеры — в `style.css`.
-- Плотность символов и обработка изображения — в `script.js`.
-- Для замены фоновой картинки положи новое изображение в `assets/background-source.jpg`, сохранив имя файла.
+## Editing
+- `index.html` — text and links.
+- `style.css` — layout, colors, translucent link cards.
+- `script.js` — ASCII rendering and blink timing.
+- `assets/` — avatar and background source assets.
 
-Логотипы основных платформ встроены как SVG прямо в HTML, поэтому для них не нужны внешние API или загрузка с CDN.
+No external social-platform API is needed for the app logos.
