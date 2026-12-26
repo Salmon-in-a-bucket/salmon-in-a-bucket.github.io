@@ -1,17 +1,16 @@
 # Salmon — personal website
 
 ## Publish with GitHub Pages
-1. Keep this repository public if you want the site publicly accessible.
-2. Upload the contents of this folder to the repository root.
-3. In Settings → Pages, select `Deploy from a branch`, branch `main`, folder `/ (root)`, then Save.
+1. Upload the contents of this folder to the root of `Salmon-in-a-bucket.github.io`.
+2. In Settings → Pages, select `Deploy from a branch`, branch `main`, folder `/ (root)`.
+3. Commit changes and wait for GitHub Pages to deploy.
 
 ## Background
-The site uses one static ASCII-art image (`assets/background-ascii.png`) taken from the exact version selected by Salmon. It is rendered as one fixed, proportionally scaled image on phones, tablets and desktops. It is never tiled, repeated, or regenerated at different breakpoints.
+A single 1920×1080 static ASCII portrait is used on every device. It is centered, scaled proportionally to the viewport width, never tiled, and remains fixed behind the scrolling content.
 
 ## Editing
-- `index.html`: text, grouping and links.
-- `style.css`: layout, colors, translucent cards and responsive sizing.
-- `script.js`: year and icon fallback.
-- `assets/`: avatar and background images.
-
-Brand icons load from Simple Icons CDN and are tinted to one consistent dark-green accent. Telegram uses the same local SVG mark for every channel.
+- `index.html`: text, profile labels, and links.
+- `style.css`: layout, colors, translucent cards, responsive rules.
+- `script.js`: footer year.
+- `assets/background-ascii.png`: unified static ASCII background.
+- `assets/avatar.png`: profile avatar.
