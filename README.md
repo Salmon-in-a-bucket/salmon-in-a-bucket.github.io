@@ -1,17 +1,17 @@
 # Salmon — personal website
 
-Static GitHub Pages profile.
+## Publish with GitHub Pages
+1. Keep this repository public if you want the site publicly accessible.
+2. Upload the contents of this folder to the repository root.
+3. In Settings → Pages, select `Deploy from a branch`, branch `main`, folder `/ (root)`, then Save.
 
-## Publish / update
-Upload the contents of this folder to the root of `Salmon-in-a-bucket.github.io` and commit to `main`. GitHub Pages deploys from the root of `main`.
-
-## Assets
-- `assets/avatar.png`: profile avatar.
-- `assets/background-source.jpg` and `assets/background-mask.png`: source portrait and silhouette mask for the ASCII background.
-- Social brand marks use Simple Icons SVGs from `cdn.simpleicons.org`, with a pinned jsDelivr mirror and inline fallbacks if a CDN is unavailable. Simple Icons documents its CDN and icon set at https://github.com/simple-icons/simple-icons.
-- The brand marks are standard SVG logos displayed inside matching rounded-square tiles; they are not platform-supplied adaptive launcher packages.
+## Background
+The site uses one static ASCII-art image (`assets/background-ascii.png`) taken from the exact version selected by Salmon. It is rendered as one fixed, proportionally scaled image on phones, tablets and desktops. It is never tiled, repeated, or regenerated at different breakpoints.
 
 ## Editing
-- `index.html`: text and links.
-- `style.css`: layout, colors, translucent link cards.
-- `script.js`: ASCII background rendering and subtle blink effect.
+- `index.html`: text, grouping and links.
+- `style.css`: layout, colors, translucent cards and responsive sizing.
+- `script.js`: year and icon fallback.
+- `assets/`: avatar and background images.
+
+Brand icons load from Simple Icons CDN and are tinted to one consistent dark-green accent. Telegram uses the same local SVG mark for every channel.
